@@ -20,7 +20,8 @@
     },
     "include": [
         "*.ts",
-        "**/*.ts"
+        "**/*.ts",
+        "mcp.js"
     ],
     "exclude": [
         "node_modules",
